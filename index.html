@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MATDROMEDA | POTHONON GALAXY</title>
+    <style>
+        /* THE VIBE: Nature/Cyberpunk */
+        body {
+            background: #050a05; /* Deep Jungle Green-Black */
+            color: #00ff88;      /* Neon Moss Green */
+            font-family: 'Courier New', monospace;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .header {
+            margin-top: 50px;
+            text-align: center;
+            border: 2px solid #00ff88;
+            padding: 20px;
+            box-shadow: 0 0 20px #00ff88;
+        }
+
+        /* STICKY RADIO PLAYER */
+        .radio-bar {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background: rgba(0, 255, 136, 0.1);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid #00ff88;
+            padding: 15px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            z-index: 100;
+        }
+
+        .btn {
+            background: transparent;
+            border: 1px solid #00ff88;
+            color: #00ff88;
+            padding: 10px 20px;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            background: #00ff88;
+            color: #050a05;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>MATDROMEDA</h1>
+        <p>CURRENT ERA: POTHONON (UKG/JAZZ JUNGLE)</p>
+    </div>
+
+    <div style="margin-top: 100px;">
+        <button class="btn" onclick="alert('Merch Portal Opening Soon...')">Shop Merch</button>
+    </div>
+
+    <div class="radio-bar">
+        <span>NOW TUNED TO: POTHONON RADIO</span>
+        <audio id="radio" src="YOUR_AUDIO_LINK_HERE.mp3"></audio>
+        <button class="btn" onclick="document.getElementById('radio').play()">PLAY</button>
+        <button class="btn" onclick="document.getElementById('radio').pause()">PAUSE</button>
+    </div>
+
+</body>
+</html>
